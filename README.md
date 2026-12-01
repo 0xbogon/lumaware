@@ -9,6 +9,8 @@ the others fade out after a short delay.
 - Auto-dim on/off switch, and Launch at login switch
 - Restores brightness on sleep, wake, quit and Ctrl+C
 - Picks up brightness-key changes and newly attached displays automatically
+- Works with macOS Universal Control: run Lumaware on each Mac and a display dims
+  when the cursor is on the other Mac
 
 Works with displays that macOS exposes brightness for: Apple Thunderbolt Displays, LG UltraFine,
 Studio Display, and built-in screens. Generic DDC monitors are not supported.

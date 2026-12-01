@@ -18,8 +18,9 @@ let agentURL = FileManager.default.homeDirectoryForCurrentUser
         let plist: [String: Any] = [
             "Label": agentLabel,
             "ProgramArguments": [exe],
-            "RunAtLoad": true,
-            "KeepAlive": ["SuccessfulExit": false],   // Quit from the menu stays quit
+            // SuccessfulExit=false makes launchd start the job at load (so no RunAtLoad key is
+            // needed) and relaunch it after a crash, while a clean exit(0) from Quit stays quit.
+            "KeepAlive": ["SuccessfulExit": false],
         ]
         try? FileManager.default.createDirectory(at: agentURL.deletingLastPathComponent(),
                                                  withIntermediateDirectories: true)

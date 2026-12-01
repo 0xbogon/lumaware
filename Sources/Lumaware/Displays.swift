@@ -56,6 +56,7 @@ var keys: [CGDirectDisplayID: String] = [:]
 var paused = false
 var wakeGen = 0
 var tickCount = 0
+var wasAtEdge = false
 
 /// Single place where we write brightness, so we always know when we last touched it.
 @Sendable func setBrightness(_ id: CGDirectDisplayID, _ v: Float) {
